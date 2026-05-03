@@ -25,3 +25,22 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+
+# Security / secrets
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
